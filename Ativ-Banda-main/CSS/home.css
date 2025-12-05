@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-image: linear-gradient(
+    to right,
+    rgb(56, 53, 53),
+    rgba(0, 0, 0, 0.932)
+  );
+}
+
+.h-title {
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  color: rgb(226, 203, 68);
+  margin-bottom: 10px;
+  text-shadow: 0px 0px 20px rgb(233, 170, 52);
+  letter-spacing: 10px;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+header a {
+  font-size: 20px;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.658);
+  color: rgb(255, 255, 255);
+  border: 2px solid black;
+  transition: all.3s ease-in-out;
+}
+
+header a:hover {
+  border-radius: 7px;
+  text-shadow: 0px 0px 10px rgb(233, 170, 52);
+  color: rgb(226, 203, 68);
+  transform: scale(1.1);
+}
+
+main {
+  
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("img/Picassos\ Falsos\ 1987.jpg");
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  padding-bottom: 50px;
+}
+
+.texto h1,
+h6 {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  color: white;
+}
+
+.pablo {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  flex-wrap: wrap;
+  max-width: 30%;
+  display: flex;
+  justify-content: center;
+  border: 3px solid rgb(190, 158, 31);
+  margin: 30px 30px 0 20px;
+  box-shadow: 10px 10px 0 rgba(230, 160, 21, 0.784);
+  transition: all.3s ease-in-out;
+  background-color: aliceblue;
+  color: black;
+}
+
+.pablo:hover {
+  box-shadow: 0px 0px 20px rgb(238, 255, 0);
+  transform: scale(1.1);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), 
+    url("img/ arte\ falsa.jpg");
+      background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-shadow: 0px 0px 10px rgb(255, 255, 255);
+}
+
+.img-pablo {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0px 0px 30px rgb(228, 198, 76);
+  margin-top: 20px;
+}
+
+.main-content {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.texto {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 70%;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  margin: 20px;
+  line-height: 30px;
+}
+
+p {
+  margin-bottom: 7px;
+  font-size: x-large;
+  color: aliceblue;
+}
+
+i {
+  font-size: 20px;
+}
+
+footer {
+  background-color: rgb(56, 53, 53);
+  color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-size: 18px;
+  height: 15vh;
+
+}
+
